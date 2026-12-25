@@ -1,0 +1,27 @@
+{
+    "system_name" : "CyberGuardian",
+    "owner":  "SOC Engineering",
+    "intended_use": "Autonmous alert triage with human escalation",
+    "risk_tier_context" : "HIGH",
+    "controls": {
+        "govern": {
+            "named_owner": true,
+            "inventory_logged": true, 
+            "third_party_reviewed": false
+        },
+        "map":{
+            "intended_purpose_reviewed": true,
+            "impact_assesment_done": true
+        },
+        "measure": {
+            "red_teamed" : false,
+            "bias_tested": false, 
+            "drift_monitoring": true      
+        }, 
+        "manage": {
+            "human_override_enabled": false, 
+            "audit_logging_enabled" : true, 
+            "incident_response_plan": true
+        }
+    }
+}
